@@ -1,4 +1,6 @@
 Hola|Hola, ¿En que puedo ayudar?
+Adiós|Feliz día, un gusto atenderte
+Adios|Feliz día, un gusto atenderte
 ¿Qué es Gm&MO Desarrollo?|Es un Proyecto Cristiano orientada a los servicios de software para apoyo de proyecciones
 ¿Los Software Gratis?|Sí, los softwares son gratuitos siempre que se usen conforme a los términos de uso y las leyes de protección correspondientes.
 ¿Cómo se mantiene el proyecto?|Sí, son seguros: no contienen virus ni amenazas. Además, no recopilamos datos de los usuarios al utilizarlos.
@@ -90,6 +92,8 @@ Hola|Hola, ¿En que puedo ayudar?
 ¿Cuál es el lema de despedida?|“Todo lo que hagan, háganlo de corazón, como para el Señor y no para los hombres.” (Colosenses 3:23)
 ¿Qué versiones de Biblia tienen para ProyexC?|Biblias disponibles en español, english, deutsch, français, 日本語, עִברִית, Italiano, Português, Русский y عربي
 Hello|Hello, how can I help you?
+Goodbye|Have a great day, it was a pleasure serving you
+Goodbye|Have a great day, it was a pleasure serving you
 What is Gm&MO Desarrollo?|It's a Christian project focused on software services to support projections.
 Is the software free?|Yes, the software is free as long as it's used in accordance with the terms of use and applicable data protection laws.
 How is the project maintained?|Yes, it's secure: it doesn't contain viruses or other threats. Furthermore, we don't collect user data when using it.

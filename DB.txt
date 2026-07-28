@@ -89,66 +89,66 @@ Hola|Hola, ¿En que puedo ayudar?
 ¿Cómo agradece el proyecto?|Agradecemos tu interés y apoyo. Tu retroalimentación nos ayuda a mejorar y crecer.
 ¿Cuál es el lema de despedida?|“Todo lo que hagan, háganlo de corazón, como para el Señor y no para los hombres.” (Colosenses 3:23)
 ¿Qué versiones de Biblia tienen para ProyexC?|Biblias disponibles en español, english, deutsch, français, 日本語, עִברִית, Italiano, Português, Русский y عربي
-Hello | Hello, how can I help you?
-What is Gm&MO Desarrollo?| It's a Christian project focused on software services to support projections.
-Is the software free?| Yes, the software is free as long as it's used in accordance with the terms of use and applicable data protection laws.
-How is the project maintained?| Yes, it's secure: it doesn't contain viruses or other threats. Furthermore, we don't collect user data when using it.
-Is the software safe?| Yes, it's safe: it doesn't contain viruses or other threats. Furthermore, we don't collect user data when using it.
-Where is the project located?| Currently, the project operates virtually. It's not a registered company, but a personal digital initiative founded in Guatemala City, Guatemala.
-Which countries does the project serve?| Due to its small size, the project only serves Spanish- and English-speaking countries.
-What communication channels do you use?| The official channels are email and social media pages (LinkedIn, X, and email). Why is the website hosted on Blogger?| The website is hosted on Blogger because, being a small project, we don't have the resources to acquire our own domain. This free platform allows us to maintain a digital presence and offer our services in an accessible way.
-What is HCG v3?| HCG v3 is free software that projects hymns and readings from the Celebrate His Glory Hymnal with dynamic backgrounds.
-What are the minimum software requirements?| It requires Microsoft .NET 4.8+, Windows 10/11, 500MB of storage, 2GB of RAM, and Microsoft Edge.
-How do I download and install HCG v3?| Download it from gmandmodesarrollo.blogspot.com, extract the file, and run HCGv3.exe.
-How do I start the program?| Locate the downloaded file and double-click on HCGv3.exe. How to search for a hymn by number?| Open LHMC v1.3.exe, select 'N', enter a valid number (001–652), and click the magnifying glass.
-How to search for a hymn by title?| Open LHMC v1.3.exe, select 'T', type the title of the verse, and click the magnifying glass.
-How to search for a hymn by verse?| Open LHMC v1.3.exe, select 'E', type part of the verse, and click the magnifying glass.
-What if I don't remember the hymn number?| You can search by verse or title and then switch to 'N' to get the number.
-How to navigate between verses?| Use the right arrow to go next and the left arrow to go previous.
-How to navigate between verses in a list?| Press the three-line button and select the desired verse twice. How to refresh verses?| Press the refresh button to reload the verse.
-How to maximize the search box size?| Press the >> arrows to enlarge the search box window.
-How to minimize the search box size?| Press the << arrows to reduce the search box window.
-How to minimize or view the presentation window?| Press the Min button to hide and redisplay the window.
-How to restore the verse presentation?| Press Restore to display the verse presentation.
-How to end the verse presentation?| Press End Presentation to remove it and return to the home screen.
-How to manually configure the font?| Select the font, size, and orientation, and apply changes; settings can be reset.
-How to configure automatic font size?| Use the + or – buttons or slide the handle to adjust the size.
-How to switch between uppercase and normal?| Select A for uppercase and Aa to return to the original font.
-How to set a dynamic or static background?| Select the tile button, choose an image, and open; to revert, press X.
-How to change the font thickness?| Select shadow or linear border in the orientation options.
-How to adjust the thickness size?| Move the handle to the desired size to display the text with a dynamic or static background.
-How to set a solid background?| Select the page and font color in the toolbar and apply.
-How to navigate between stanzas with a solid background?| Use < for previous and > for next when there is no dynamic or static background. How do I set the home screen background?| Select a default, custom, or colored background from Background Settings.
-How do I set the welcome message?| In Background Settings, show or hide the message; you can move it by clicking and dragging.
-What is Single Screen mode?| Splits the screen into a main area and a toolbar; activate it with 'U. Screen Mode' and exit with 'Q. Single Pan'.
-How do I restore the toolbar if it closes?| Click on the background of the main screen, and the toolbar will reappear.
-What is LHMC v1.3?| It is free software that allows you to project song lyrics or hymns with dynamic backgrounds (GIF, PNG, JPG) and customization options for congregations or organizations.
-What are the minimum software requirements?| 1. Microsoft .NET 4.8 or later. 2. Windows 10/11. 3. 500MB of disk or USB storage. 4. 2GB of RAM minimum. 5. Microsoft Edge installed.
+Hello |Hello, how can I help you?
+What is Gm&MO Desarrollo?|It's a Christian project focused on software services to support projections.
+Is the software free?|Yes, the software is free as long as it's used in accordance with the terms of use and applicable data protection laws.
+How is the project maintained?|Yes, it's secure: it doesn't contain viruses or other threats. Furthermore, we don't collect user data when using it.
+Is the software safe?|Yes, it's safe: it doesn't contain viruses or other threats. Furthermore, we don't collect user data when using it.
+Where is the project located?|Currently, the project operates virtually. It's not a registered company, but a personal digital initiative founded in Guatemala City, Guatemala.
+Which countries does the project serve?|Due to its small size, the project only serves Spanish- and English-speaking countries.
+What communication channels do you use?|The official channels are email and social media pages (LinkedIn, X, and email). Why is the website hosted on Blogger?|The website is hosted on Blogger because, being a small project, we don't have the resources to acquire our own domain. This free platform allows us to maintain a digital presence and offer our services in an accessible way.
+What is HCG v3?|HCG v3 is free software that projects hymns and readings from the Celebrate His Glory Hymnal with dynamic backgrounds.
+What are the minimum software requirements?|It requires Microsoft .NET 4.8+, Windows 10/11, 500MB of storage, 2GB of RAM, and Microsoft Edge.
+How do I download and install HCG v3?|Download it from gmandmodesarrollo.blogspot.com, extract the file, and run HCGv3.exe.
+How do I start the program?|Locate the downloaded file and double-click on HCGv3.exe. How to search for a hymn by number?|Open LHMC v1.3.exe, select 'N', enter a valid number (001–652), and click the magnifying glass.
+How to search for a hymn by title?|Open LHMC v1.3.exe, select 'T', type the title of the verse, and click the magnifying glass.
+How to search for a hymn by verse?|Open LHMC v1.3.exe, select 'E', type part of the verse, and click the magnifying glass.
+What if I don't remember the hymn number?|You can search by verse or title and then switch to 'N' to get the number.
+How to navigate between verses?|Use the right arrow to go next and the left arrow to go previous.
+How to navigate between verses in a list?|Press the three-line button and select the desired verse twice. How to refresh verses?|Press the refresh button to reload the verse.
+How to maximize the search box size?|Press the >> arrows to enlarge the search box window.
+How to minimize the search box size?|Press the << arrows to reduce the search box window.
+How to minimize or view the presentation window?|Press the Min button to hide and redisplay the window.
+How to restore the verse presentation?|Press Restore to display the verse presentation.
+How to end the verse presentation?|Press End Presentation to remove it and return to the home screen.
+How to manually configure the font?|Select the font, size, and orientation, and apply changes; settings can be reset.
+How to configure automatic font size?|Use the + or – buttons or slide the handle to adjust the size.
+How to switch between uppercase and normal?|Select A for uppercase and Aa to return to the original font.
+How to set a dynamic or static background?|Select the tile button, choose an image, and open; to revert, press X.
+How to change the font thickness?|Select shadow or linear border in the orientation options.
+How to adjust the thickness size?|Move the handle to the desired size to display the text with a dynamic or static background.
+How to set a solid background?|Select the page and font color in the toolbar and apply.
+How to navigate between stanzas with a solid background?|Use < for previous and > for next when there is no dynamic or static background. How do I set the home screen background?|Select a default, custom, or colored background from Background Settings.
+How do I set the welcome message?|In Background Settings, show or hide the message; you can move it by clicking and dragging.
+What is Single Screen mode?|Splits the screen into a main area and a toolbar; activate it with 'U. Screen Mode' and exit with 'Q. Single Pan'.
+How do I restore the toolbar if it closes?|Click on the background of the main screen, and the toolbar will reappear.
+What is LHMC v1.3?|It is free software that allows you to project song lyrics or hymns with dynamic backgrounds (GIF, PNG, JPG) and customization options for congregations or organizations.
+What are the minimum software requirements?|1. Microsoft .NET 4.8 or later. 2. Windows 10/11. 3. 500MB of disk or USB storage. 4. 2GB of RAM minimum. 5. Microsoft Edge installed.
 How to download and install LHMC?|1. Go to gmandmodesarrollo.blogspot.com. 2. Locate the LHMC section. 3. Click Download. 4. Extract the file to your PC or USB drive. 5. Run LHMC v1.3.exe to start.
 How to start the program?|1. Locate the folder where you downloaded LHMC. 2. Double-click LHMC v1.3.exe. 3. The program will open to the main screen.
 How to add new lyrics?|1. Run LHMC v1.3.exe. 2. Press the button with the + symbol. 3. Enter the title, author, composer, year, and lyrics. 4. Remember that each line break in the lyrics will be a slide. 5. Click Add.
 How to edit existing lyrics?|1. Go to the song list. 2. Select the lyrics to modify. 3. Press Edit. 4. Make changes. 5. Click Save.
-How to delete lyrics?| 1. Go to the song list. 2. Select the lyrics to delete. 3. Press the x icon. 4. The lyrics will be deleted from the list.
-How to change the language?| 1. Go to the toolbar. 2. Select the language from the drop-down list.
-How to display selected lyrics?| 1. In the toolbar, locate the song list. 2. Double-click the lyrics title. 3. It will be displayed on the second screen.
-How to add or remove text?| 1. In the toolbar, select the x icon to hide it. 2. To show it again, select the eye icon.
-How to move slides?| 1. Use the left arrow icon to go back. 2. Use the right arrow icon to go forward.
-How to navigate between slides in a list?| 1. In the toolbar, select the three-line icon. 2. All slides will be displayed. 3. Double-click the slide you want to view. 4. To close the list, click the three-line icon again.
-How to add a background to text?| 1. In the toolbar, select the image icon. 2. Choose a JPG, PNG, or GIF file. 3. Click Open. 4. If the text was already loaded, reload it to apply the background.
-How to add text thickness?| 1. At the bottom, select Weight. 2. Choose between Shadow or Linear Border. 3. Adjust the level using the control.
+How to delete lyrics?|1. Go to the song list. 2. Select the lyrics to delete. 3. Press the x icon. 4. The lyrics will be deleted from the list.
+How to change the language?|1. Go to the toolbar. 2. Select the language from the drop-down list.
+How to display selected lyrics?|1. In the toolbar, locate the song list. 2. Double-click the lyrics title. 3. It will be displayed on the second screen.
+How to add or remove text?|1. In the toolbar, select the x icon to hide it. 2. To show it again, select the eye icon.
+How to move slides?|1. Use the left arrow icon to go back. 2. Use the right arrow icon to go forward.
+How to navigate between slides in a list?|1. In the toolbar, select the three-line icon. 2. All slides will be displayed. 3. Double-click the slide you want to view. 4. To close the list, click the three-line icon again.
+How to add a background to text?|1. In the toolbar, select the image icon. 2. Choose a JPG, PNG, or GIF file. 3. Click Open. 4. If the text was already loaded, reload it to apply the background.
+How to add text thickness?|1. At the bottom, select Weight. 2. Choose between Shadow or Linear Border. 3. Adjust the level using the control.
 How to change font and alignment?|1. At the bottom, select F for font style. 2. Use the arrows to center, move the title and text to the right or left.
 How to change font size?|1. At the bottom, adjust the size using the control. 2. Apply changes to both the title and text.
 How to search for a font?|1. At the top, use the search bar. 2. Enter the font text. 3. The system will highlight matches.
 How to show or hide the screen?|1. In the toolbar, select the screen icon. 2. To hide, press once. 3. To show again, press again.
 How to access settings?|1. In the toolbar, select the settings icon. 2. Adjust the available options.
 How to set a background on the screen?|1. In settings, select default background. 2. For a custom background, use the … button and choose an image. 3. For a solid color, select Color and choose from the palette.
-How to display a welcome message?| 1. In settings, type the desired message. 2. Click Display. 3. The message will appear on the main screen.
-What is ProyexC?| ProyexC is free software designed to project multimedia content at religious, educational, and cultural events. It allows you to display hymns, verses, videos, live camera feeds, and interactive widgets, offering customization according to the needs of the congregation or organization.
-What are the minimum software requirements?| 1. Microsoft .NET 4.8 or later. 2. Windows 10/11. 3. 500MB of disk or USB storage. 4. 2GB of RAM minimum. 5. Microsoft Edge installed.
-How to download and install ProyexC?| 1. Go to gmandmodesarrollo.blogspot.com. 2. Locate the ProyexC section. 3. Click Download. 4. Extract the file to your PC or USB drive. 5. Run ProyexC.exe to start the program.
-How to start the program?| 1. Locate the folder where you downloaded ProyexC. 2. Double-click ProyexC.exe. 3. The program will open to the main screen.
-How to project Bible verses?| 1. Select the Bible option in the toolbar. 2. Choose the available Bible version. 3. Enter the desired passage. 4. Click Project to display it on the screen.
-How to project multimedia (videos, images, camera feed)?| 1. In the toolbar, select the Multimedia module. 2. Click Load File for videos or images. 3. For live camera feeds, select Activate Camera. 4. Click Project to display it.
+How to display a welcome message?|1. In settings, type the desired message. 2. Click Display. 3. The message will appear on the main screen.
+What is ProyexC?|ProyexC is free software designed to project multimedia content at religious, educational, and cultural events. It allows you to display hymns, verses, videos, live camera feeds, and interactive widgets, offering customization according to the needs of the congregation or organization.
+What are the minimum software requirements?|1. Microsoft .NET 4.8 or later. 2. Windows 10/11. 3. 500MB of disk or USB storage. 4. 2GB of RAM minimum. 5. Microsoft Edge installed.
+How to download and install ProyexC?|1. Go to gmandmodesarrollo.blogspot.com. 2. Locate the ProyexC section. 3. Click Download. 4. Extract the file to your PC or USB drive. 5. Run ProyexC.exe to start the program.
+How to start the program?|1. Locate the folder where you downloaded ProyexC. 2. Double-click ProyexC.exe. 3. The program will open to the main screen.
+How to project Bible verses?|1. Select the Bible option in the toolbar. 2. Choose the available Bible version. 3. Enter the desired passage. 4. Click Project to display it on the screen.
+How to project multimedia (videos, images, camera feed)?|1. In the toolbar, select the Multimedia module. 2. Click Load File for videos or images. 3. For live camera feeds, select Activate Camera. 4. Click Project to display it.
 How to use timers and dynamic messages?|1. Select the Timer or Message widget. 2. Set the time or type the text. 3. Click Show to project it on the screen. 4. To stop, select Hide.
 How to conduct live polls or ask questions?|1. Activate the Polls module. 2. Enter the questions and answer options. 3. Click Start Poll. 4. The results will be displayed on the screen in real time.
 How to record or share your screen?|1. Select the Recording or Streaming option. 2. Configure the output (file or streaming). 3. Click Start to begin. 4. To finish, select Stop.
@@ -157,20 +157,20 @@ How to customize with widgets?|1. Select the desired widget (clock, notes, messa
 How to use the technical console?|1. Open the integrated console from the toolbar. 2. Enter specific commands to automate functions. 3. Run and observe the results on the screen.
 How to recover the toolbar if it closes?|Click on the background of the main screen and the toolbar will reappear automatically.
 How to end a projection?|1. Select the End Projection option. 2. The screen will return to the home screen. 3. All modules will close.
-What is Gm&MO Desarrollo?|It is a Christian project founded on October 28, 2025, specializing in creating free software to support projections in congregations and organizations. What is the project's motto?| The motto is based on Colossians 3:23: “Whatever you do, work at it with all your heart, as working for the Lord, not for human masters.”
-What software does Gm&MO Desarrollo offer?| Currently, it offers three programs: ProyexC, HCG v3, and LHMC v1.3.
-What is ProyexC?| It is free software for managing and projecting music, video, images, PowerPoint presentations, text, web pages, calendars, timers, camera feeds, and Bible versions. Available in Spanish and English.
-What languages ​​does ProyexC support?| It is available in Spanish, English, German, and French.
-What is HCG v3?| It is free software that projects hymns and readings from the Celebrate His Glory Hymnal with dynamic backgrounds. Available in Spanish.
-How many hymns does HCG v3 include?| It includes numbered readings and hymns from 001 to 652.
-What is LHMC v1.3?| It is free software for projecting song lyrics or hymns with dynamic backgrounds and customization options. Available in Spanish, English, and Japanese.
-Where can the programs be downloaded?| All programs can be downloaded from the official website: https://gmandmodesarrollo.blogspot.com/
-Are the programs safe?| Yes, all have been tested on VirusTotal and found to be safe, although they currently do not have an official digital signature certificate, so Windows may display "Unknown Publisher."
-In what city is the project based?| The project is based in Guatemala City, Guatemala. Who welcomes me?| Welcome to the Gm&MO Desarrollo Project, a Christian space dedicated to technological innovation and service to communities and organizations.
-How does the project greet you?| Hello! Thank you for visiting Gm&MO Desarrollo. We hope our tools will be a blessing to your congregation and activities.
-What is the opening message?| Our purpose is to serve with excellence and faith, integrating Christian values ​​with accessible technology.
-How does the project say goodbye?| Thank you for trusting Gm&MO Desarrollo. We continue working to offer you free and useful digital solutions.
-What is the closing message?| May God bless your life and your community. See you soon!
-How does the project express its gratitude?| We appreciate your interest and support. Your feedback helps us improve and grow.
-What is the closing motto?| “Whatever you do, work at it with all your heart, as working for the Lord, not for human masters.” (Colossians 3:23)
-What Bible versions do you have for ProyexC?| Bibles available in Español, english, deutsch, français, 日本語, עִברִית, Italiano, Português, Русский y عربي
+What is Gm&MO Desarrollo?|It is a Christian project founded on October 28, 2025, specializing in creating free software to support projections in congregations and organizations. What is the project's motto?|The motto is based on Colossians 3:23: “Whatever you do, work at it with all your heart, as working for the Lord, not for human masters.”
+What software does Gm&MO Desarrollo offer?|Currently, it offers three programs: ProyexC, HCG v3, and LHMC v1.3.
+What is ProyexC?|It is free software for managing and projecting music, video, images, PowerPoint presentations, text, web pages, calendars, timers, camera feeds, and Bible versions. Available in Spanish and English.
+What languages ​​does ProyexC support?|It is available in Spanish, English, German, and French.
+What is HCG v3?|It is free software that projects hymns and readings from the Celebrate His Glory Hymnal with dynamic backgrounds. Available in Spanish.
+How many hymns does HCG v3 include?|It includes numbered readings and hymns from 001 to 652.
+What is LHMC v1.3?|It is free software for projecting song lyrics or hymns with dynamic backgrounds and customization options. Available in Spanish, English, and Japanese.
+Where can the programs be downloaded?|All programs can be downloaded from the official website: https://gmandmodesarrollo.blogspot.com/
+Are the programs safe?|Yes, all have been tested on VirusTotal and found to be safe, although they currently do not have an official digital signature certificate, so Windows may display "Unknown Publisher."
+In what city is the project based?|The project is based in Guatemala City, Guatemala. Who welcomes me?|Welcome to the Gm&MO Desarrollo Project, a Christian space dedicated to technological innovation and service to communities and organizations.
+How does the project greet you?|Hello! Thank you for visiting Gm&MO Desarrollo. We hope our tools will be a blessing to your congregation and activities.
+What is the opening message?|Our purpose is to serve with excellence and faith, integrating Christian values ​​with accessible technology.
+How does the project say goodbye?|Thank you for trusting Gm&MO Desarrollo. We continue working to offer you free and useful digital solutions.
+What is the closing message?|May God bless your life and your community. See you soon!
+How does the project express its gratitude?|We appreciate your interest and support. Your feedback helps us improve and grow.
+What is the closing motto?|“Whatever you do, work at it with all your heart, as working for the Lord, not for human masters.” (Colossians 3:23)
+What Bible versions do you have for ProyexC?|Bibles available in Español, english, deutsch, français, 日本語, עִברִית, Italiano, Português, Русский y عربي

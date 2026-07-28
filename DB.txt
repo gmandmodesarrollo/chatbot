@@ -1,0 +1,90 @@
+Hola|Hola, ¿En que puedo ayudar?
+¿Qué es Gm&MO Desarrollo?|Es un Proyecto Cristiano orientada a los servicios de software para apoyo de proyecciones
+¿Los Software Gratis?|Sí, los softwares son gratuitos siempre que se usen conforme a los términos de uso y las leyes de protección correspondientes.
+¿Cómo se mantiene el proyecto?|Sí, son seguros: no contienen virus ni amenazas. Además, no recopilamos datos de los usuarios al utilizarlos.
+¿Son Seguros los softwares?|Sí, son seguros: no contienen virus ni amenazas. Además, no recopilamos datos de los usuarios al utilizarlos.
+¿Dónde está Ubicada el Proyecto?|Actualmente, el proyecto funciona de manera virtual. No es una empresa registrada, sino una iniciativa digital personal fundada en Ciudad de Guatemala, Guatemala.
+¿El proyecto a que países brinda servicio?|Por su tamaño reducido, el proyecto brinda servicio únicamente a países de habla española e inglesa.
+¿Qué medio de comunicación disponen?|Los medios oficiales son el correo electrónico y las páginas en redes sociales (LinkedIn, X y correo electrónico).
+¿Porque la página web se encuentra alojado en un Blogger?|La página web se encuentra alojada en Blogger porque, al ser un proyecto pequeño, no disponemos de los recursos necesarios para adquirir un dominio propio. Esta plataforma gratuita nos permite mantener presencia digital y ofrecer nuestros servicios de manera accesible.
+¿Qué es HCG v3?|HCG v3 es un software gratuito que proyecta himnos y lecturas del Himnario Celebremos su Gloria con fondos dinámicos.
+¿Cuáles son los requisitos mínimos del software?|Requiere Microsoft .Net 4.8+, Windows 10/11, 500MB de almacenamiento, 2GB de RAM y Microsoft Edge.
+¿Cómo se descarga e instala HCG v3?|Se descarga desde gmandmodesarrollo.blogspot.com, se extrae el archivo y se ejecuta HCGv3.exe.
+¿Cómo iniciar el programa?|Ubicar el archivo descargado y hacer doble clic en HCGv3.exe.
+¿Cómo buscar un himno por número?|Abrir LHMC v1.3.exe, seleccionar 'N', ingresar un número válido (001–652) y dar clic en la lupa.
+¿Cómo buscar un himno por título?|Abrir LHMC v1.3.exe, seleccionar 'T', escribir el título de la estrofa y dar clic en la lupa.
+¿Cómo buscar un himno por estrofa?|Abrir LHMC v1.3.exe, seleccionar 'E', escribir parte de la estrofa y dar clic en la lupa.
+¿Qué hacer si no recuerdo el número del himno?|Puedes buscar por estrofa o título y luego cambiar a 'N' para obtener el número.
+¿Cómo avanzar entre estrofas?|Usar la flecha derecha para siguiente y la flecha izquierda para anterior.
+¿Cómo avanzar entre estrofas por listado?|Presionar el botón de tres líneas y seleccionar dos veces la estrofa deseada.
+¿Cómo actualizar las estrofas?|Presionar el botón de actualizar para volver a cargar la estrofa.
+¿Cómo maximizar el tamaño del buscador?|Presionar las flechas >> para agrandar la ventana del buscador.
+¿Cómo minimizar el tamaño del buscador?|Presionar las flechas << para reducir la ventana del buscador.
+¿Cómo minimizar o ver la ventana de presentación?|Presionar el botón Min para ocultar y volver a mostrar la ventana.
+¿Cómo recuperar la presentación de la estrofa?|Presionar Recuperar para mostrar la visualización de la estrofa.
+¿Cómo finalizar la presentación de la estrofa?|Presionar Fin Presentación para quitarla y volver a la pantalla de inicio.
+¿Cómo configurar manualmente la fuente?|Seleccionar fuente, tamaño, orientación y aplicar cambios; se puede restablecer configuración.
+¿Cómo configurar tamaño de fuente automática?|Usar los botones + o – o deslizar el controlador para ajustar el tamaño.
+¿Cómo cambiar entre mayúscula y normal?|Seleccionar A para mayúscula y Aa para retornar a la letra original.
+¿Cómo poner un fondo dinámico o estático?|Seleccionar el botón mosaico, elegir una imagen y abrir; para revertir presionar X.
+¿Cómo cambiar el grosor de la letra?|Seleccionar sombra o borde lineal en las opciones de orientación.
+¿Cómo ajustar el tamaño del grosor?|Mover el controlador al tamaño deseado para mostrar la letra con fondo dinámico o estático.
+¿Cómo poner un fondo sólido?|Seleccionar color de página y letra en la barra de herramientas y aplicar.
+¿Cómo movilizarse entre estrofas con fondo sólido?|Usar < para anterior y > para siguiente cuando no hay fondo dinámico o estático.
+¿Cómo configurar el fondo de pantalla de inicio?|Seleccionar fondo predeterminado, personalizado o de color desde Configuración de Fondo.
+¿Cómo configurar el mensaje de bienvenida?|En Configuración de Fondo, mostrar u ocultar el mensaje; se puede mover con clic sostenido.
+¿Qué es el modo Única Pantalla?|Divide la pantalla en principal y barra de herramientas; se activa con 'Modo U. Pantalla' y se sale con 'Q. Única Pan'.
+¿Cómo recuperar la barra de herramientas si se cierra?|Dar clic en el fondo de la pantalla principal y la barra de herramientas reaparece.
+¿Qué es LHMC v1.3?|Es un software gratuito que permite proyectar letras de canciones o himnos con fondos dinámicos (gif, png, jpg) y opciones de personalización para congregaciones u organizaciones.
+¿Cuáles son los requisitos mínimos del software?|1. Microsoft .Net 4.8 o posterior. 2. Windows 10/11. 3. 500MB de almacenamiento en disco o USB. 4. 2GB de RAM como mínimo. 5. Microsoft Edge instalado.
+¿Cómo descargar e instalar LHMC?|1. Dirígete a gmandmodesarrollo.blogspot.com. 2. Ubica la sección de LHMC. 3. Haz clic en Descargar. 4. Extrae el archivo en tu PC o USB. 5. Ejecuta LHMC v1.3.exe para iniciar.
+¿Cómo iniciar el programa?|1. Ubica la carpeta donde descargaste LHMC. 2. Haz doble clic en LHMC v1.3.exe. 3. El programa se abrirá en pantalla principal.
+¿Cómo agregar letras nuevas?|1. Ejecuta LHMC v1.3.exe. 2. Presiona el botón con símbolo +. 3. Ingresa título, autor, compositor, año y letra. 4. Recuerda que cada salto de línea en la letra será una diapositiva. 5. Haz clic en Añadir.
+¿Cómo editar una letra existente?|1. Ve a la lista de canciones. 2. Selecciona la letra a modificar. 3. Presiona Edit. 4. Realiza cambios. 5. Haz clic en Guardar.
+¿Cómo borrar una letra?|1. Ve a la lista de canciones. 2. Selecciona la letra a eliminar. 3. Presiona el icono x. 4. La letra se borrará de la lista.
+¿Cómo cambiar el idioma?|1. Dirígete a la barra de herramientas. 2. Selecciona el idioma en la lista desplegable.
+¿Cómo mostrar una letra seleccionada?|1. En la barra de herramientas, ubica la lista de canciones. 2. Haz doble clic en el título de la letra. 3. Se mostrará en la segunda pantalla.
+¿Cómo quitar o poner una letra?|1. En la barra de herramientas, selecciona el icono x para ocultar. 2. Para volver a mostrar, selecciona el icono de ojo.
+¿Cómo mover diapositivas?|1. Usa el icono de flecha izquierda para retroceder. 2. Usa el icono de flecha derecha para avanzar.
+¿Cómo moverse entre diapositivas por listado?|1. En la barra de herramientas, selecciona el icono de tres líneas. 2. Se desplegarán todas las diapositivas. 3. Haz doble clic en la que quieras mostrar. 4. Para cerrar la lista, vuelve a presionar el icono de tres líneas.
+¿Cómo poner fondo a la letra?|1. En la barra de herramientas, selecciona el icono de imagen. 2. Elige un archivo jpg, png o gif. 3. Haz clic en Abrir. 4. Si ya estaba cargada la letra, vuelve a cargarla para aplicar el fondo.
+¿Cómo poner grosor a la letra?|1. En la parte inferior, selecciona Grosor. 2. Elige entre Sombra o Borde Lineal. 3. Ajusta el nivel con el controlador.
+¿Cómo cambiar fuente y alineado?|1. En la parte inferior, selecciona F para estilo de letra. 2. Usa las flechas para centrar, mover a la derecha o izquierda el título y la letra.
+¿Cómo cambiar tamaño de letra?|1. En la parte inferior, ajusta el tamaño con el controlador. 2. Aplica cambios tanto al título como a la letra.
+¿Cómo buscar una letra?|1. En la parte superior, usa la barra de búsqueda. 2. Ingresa texto de la letra. 3. El sistema resaltará coincidencias.
+¿Cómo mostrar o quitar pantalla?|1. En la barra de herramientas, selecciona el icono de pantalla. 2. Para ocultar, presiona una vez. 3. Para volver a mostrar, presiona nuevamente.
+¿Cómo acceder a configuración?|1. En la barra de herramientas, selecciona el icono de configuración. 2. Ajusta las opciones disponibles.
+¿Cómo poner fondo a la pantalla?|1. En configuración, selecciona fondo predeterminado. 2. Para fondo personalizado, usa el botón … y elige imagen. 3. Para color sólido, selecciona Color y elige desde la paleta.
+¿Cómo mostrar mensaje de bienvenida?|1. En configuración, escribe el mensaje deseado. 2. Haz clic en Mostrar. 3. El mensaje aparecerá en pantalla principal.
+¿Qué es ProyexC?|ProyexC es un software gratuito diseñado para proyectar contenido multimedia en eventos religiosos, educativos y culturales. Permite mostrar himnos, versículos, videos, cámara en vivo y widgets interactivos, ofreciendo personalización según las necesidades de la congregación u organización.
+¿Cuáles son los requisitos mínimos del software?|1. Microsoft .Net 4.8 o posterior. 2. Windows 10/11. 3. 500MB de almacenamiento en disco o USB. 4. 2GB de RAM como mínimo. 5. Microsoft Edge instalado.
+¿Cómo descargar e instalar ProyexC?|1. Dirígete a gmandmodesarrollo.blogspot.com. 2. Ubica la sección de ProyexC. 3. Haz clic en Descargar. 4. Extrae el archivo en tu PC o USB. 5. Ejecuta ProyexC.exe para iniciar el programa.
+¿Cómo iniciar el programa?|1. Ubica la carpeta donde descargaste ProyexC. 2. Haz doble clic en ProyexC.exe. 3. El programa se abrirá en pantalla principal.
+¿Cómo proyectar versículos bíblicos?|1. Selecciona la opción Biblia en la barra de herramientas. 2. Elige la versión bíblica disponible. 3. Ingresa el pasaje deseado. 4. Haz clic en Proyectar para mostrarlo en pantalla.
+¿Cómo proyectar multimedia (videos, imágenes, cámara)?|1. En la barra de herramientas, selecciona el módulo Multimedia. 2. Haz clic en Cargar archivo para videos o imágenes. 3. Para cámara en vivo, selecciona Activar cámara. 4. Haz clic en Proyectar para mostrarlo.
+¿Cómo usar temporizadores y mensajes dinámicos?|1. Selecciona el widget de Temporizador o Mensaje. 2. Configura el tiempo o escribe el texto. 3. Haz clic en Mostrar para proyectarlo en pantalla. 4. Para detener, selecciona Ocultar.
+¿Cómo realizar encuestas o preguntas en vivo?|1. Activa el módulo de Encuestas. 2. Ingresa las preguntas y opciones de respuesta. 3. Haz clic en Iniciar encuesta. 4. Los resultados se mostrarán en pantalla en tiempo real.
+¿Cómo grabar o compartir pantalla?|1. Selecciona la opción Grabación o Transmisión. 2. Configura la salida (archivo o streaming). 3. Haz clic en Iniciar para comenzar. 4. Para finalizar, selecciona Detener.
+¿Cómo administrar secuencias de proyección?|1. Abre el módulo de Eventos BETA. 2. Organiza el orden de diapositivas y multimedia. 3. Guarda la secuencia. 4. Haz clic en Ejecutar para proyectar en orden automático.
+¿Cómo personalizar con widgets?|1. Selecciona el widget deseado (reloj, notas, mensajes). 2. Configura sus parámetros. 3. Haz clic en Añadir. 4. El widget aparecerá en la proyección.
+¿Cómo usar la consola técnica?|1. Abre la consola integrada desde la barra de herramientas. 2. Ingresa comandos específicos para automatizar funciones. 3. Ejecuta y observa los resultados en pantalla.
+¿Cómo recuperar la barra de herramientas si se cierra?|Haz clic en el fondo de la pantalla principal y la barra de herramientas reaparecerá automáticamente.
+¿Cómo finalizar una proyección?|1. Selecciona la opción Fin Proyección. 2. La pantalla volverá al inicio. 3. Todos los módulos se cerrarán.
+¿Qué es Gm&MO Desarrollo?|Es un proyecto cristiano fundado el 28 de octubre de 2025, especializado en crear software gratuito para apoyar proyecciones en congregaciones y organizaciones.
+¿Cuál es el lema del proyecto?|El lema está basado en Colosenses 3:23: “Todo lo que hagan, háganlo de corazón, como para el Señor y no para los hombres.”
+¿Qué softwares ofrece Gm&MO Desarrollo?|Actualmente ofrece tres programas: ProyexC, HCG v3 y LHMC v1.3.
+¿Qué es ProyexC?|Es un software gratuito para administrar y proyectar música, video, imágenes, PowerPoint, textos, páginas web, calendarios, cronómetros, cámara y versiones de la Biblia. Disponible en español e inglés.
+¿Qué idiomas soporta ProyexC?|Está disponible en español, inglés, alemán y francés.
+¿Qué es HCG v3?|Es un software gratuito que proyecta himnos y lecturas del Himnario Celebremos su Gloria con fondos dinámicos. Disponible en español.
+¿Cuántos himnos incluye HCG v3?|Incluye lecturas e himnos numerados del 001 al 652.
+¿Qué es LHMC v1.3?|Es un software gratuito para proyectar letras de canciones o himnos con fondos dinámicos y opciones de personalización. Disponible en español, inglés y japonés.
+¿Dónde se pueden descargar los programas?|Todos los programas se pueden descargar desde la página oficial: https://gmandmodesarrollo.blogspot.com/
+¿Son seguros los programas?|Sí, todos han sido testeados en VirusTotal como seguros, aunque actualmente no cuentan con certificado de firma digital oficial, por lo que Windows puede mostrar “Editor desconocido”.
+¿En qué ciudad está basado el proyecto?|El proyecto está basado en Ciudad de Guatemala, Guatemala.
+¿Quién me da la bienvenida?|Bienvenido al Proyecto Gm&MO Desarrollo, un espacio cristiano dedicado a la innovación tecnológica y al servicio de comunidades y organizaciones.
+¿Cómo saluda el proyecto?|¡Hola! Gracias por visitar Gm&MO Desarrollo, esperamos que nuestras herramientas sean de bendición para tu congregación y actividades.
+¿Cuál es el mensaje inicial?|Nuestro propósito es servir con excelencia y fe, integrando valores cristianos con tecnología accesible.
+¿Cómo se despide el proyecto?|Gracias por confiar en Gm&MO Desarrollo, seguimos trabajando para ofrecerte soluciones digitales gratuitas y útiles.
+¿Cuál es el mensaje de cierre?|Que Dios bendiga tu vida y tu comunidad. ¡Hasta pronto!
+¿Cómo agradece el proyecto?|Agradecemos tu interés y apoyo. Tu retroalimentación nos ayuda a mejorar y crecer.
+¿Cuál es el lema de despedida?|“Todo lo que hagan, háganlo de corazón, como para el Señor y no para los hombres.” (Colosenses 3:23)

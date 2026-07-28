@@ -89,7 +89,7 @@ Hola|Hola, ¿En que puedo ayudar?
 ¿Cómo agradece el proyecto?|Agradecemos tu interés y apoyo. Tu retroalimentación nos ayuda a mejorar y crecer.
 ¿Cuál es el lema de despedida?|“Todo lo que hagan, háganlo de corazón, como para el Señor y no para los hombres.” (Colosenses 3:23)
 ¿Qué versiones de Biblia tienen para ProyexC?|Biblias disponibles en español, english, deutsch, français, 日本語, עִברִית, Italiano, Português, Русский y عربي
-Hello |Hello, how can I help you?
+Hello|Hello, how can I help you?
 What is Gm&MO Desarrollo?|It's a Christian project focused on software services to support projections.
 Is the software free?|Yes, the software is free as long as it's used in accordance with the terms of use and applicable data protection laws.
 How is the project maintained?|Yes, it's secure: it doesn't contain viruses or other threats. Furthermore, we don't collect user data when using it.

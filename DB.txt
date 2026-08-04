@@ -3,7 +3,7 @@ Adiós|Feliz día, un gusto atenderte
 Adios|Feliz día, un gusto atenderte
 ¿Qué es Gm&MO Desarrollo?|Es un Proyecto Cristiano orientada a los servicios de software para apoyo de proyecciones
 ¿Los Software Gratis?|Sí, los softwares son gratuitos siempre que se usen conforme a los términos de uso y las leyes de protección correspondientes.
-¿Qué formatos soporta la biblia? .json de 66 libros, sqlite de 66 libros y OSIS/XML Clásico
+¿Qué formatos soporta ProyexC de biblia? .json de 66 libros, sqlite de 66 libros y OSIS/XML Clásico
 ¿Cómo se mantiene el proyecto?|Sí, son seguros: no contienen virus ni amenazas. Además, no recopilamos datos de los usuarios al utilizarlos.
 ¿Son Seguros los softwares?|Sí, son seguros: no contienen virus ni amenazas. Además, no recopilamos datos de los usuarios al utilizarlos.
 ¿Dónde está Ubicada el Proyecto?|Actualmente, el proyecto funciona de manera virtual. No es una empresa registrada, sino una iniciativa digital personal fundada en Ciudad de Guatemala, Guatemala.
@@ -93,7 +93,7 @@ Adios|Feliz día, un gusto atenderte
 ¿Cuál es el lema de despedida?|“Todo lo que hagan, háganlo de corazón, como para el Señor y no para los hombres.” (Colosenses 3:23)
 ¿Qué versiones de Biblia tienen para ProyexC?|Biblias disponibles en español, english, deutsch, français, 日本語, עִברִית, Italiano, Português, Русский y عربي
 Hello|Hello, how can I help you?
-What formats does the Bible support? 66-book .json, 66-book sqlite, and OSIS/Classic XML
+What Bible formats does ProyexC support? 66-book .json, 66-book sqlite, and OSIS/XML Classic
 Goodbye|Have a great day, it was a pleasure serving you
 Goodbye|Have a great day, it was a pleasure serving you
 What is Gm&MO Desarrollo?|It's a Christian project focused on software services to support projections.
